@@ -14,7 +14,7 @@ To take part at the WDCD-competition and to submit our solution, we need to be p
 
 I would like to see ourselves as creative professional. Mainly because I can’t stereotype myself in the – by WDCD – given profile of a student or as a start-up. The chosen category by us determines the weight of each criteria by the jury.
 
-# Our profile
+# Our mission statement
 Below our mission statement; it should be crisp and clear.
 
 SustaSphere, sustain a sphere of dignity
