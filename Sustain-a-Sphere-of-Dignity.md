@@ -22,9 +22,9 @@ Since most people tend to live on land, the obvious question arises: ‘why at s
 
 Accessibility; access to a SustaSphere is possible without harming natural resources. For instance, there is no need in cutting trees, prepare land or building road upfront. The only thing you need is a boat; preferable one that is fast and makes optimal use of natural resources (wind); for instance a catamaran.
 
-Agility; a proactive response on coming predicted natural disasters is feasible. For instance, the agility of real natural islands – or main land - is ‘rather low’. Whereas the agility of a SustaSphere - being an artificial island – with its own sources of thrust (kites / still need to be modelled...) – able to move 300 miles within 24 hours - is rather high. Based on highly standardized construction patterns (predictable physical behavior), in combination with stochastic modelling, it is feasible to simulate and 3D visualize this (agility).
+Agility; a proactive response on coming predicted natural disasters is feasible. For instance, the agility of real natural islands – or main land - is ‘rather low’. Whereas the agility of a SustaSphere - being an artificial island – with its own propulsion by kites – enabling a movement of several hundreds of kilometers within 24 hours - is rather high. Based on highly standardized construction patterns (predictable physical behavior), in combination with stochastic modelling, it is feasible to simulate and 3D visualize this (agility).
 
-Creativity; without economical constraint exposed by yield curves, currencies and cost of capital, we can focus on wasteful virtuous and barren passions; in dreams begins responsibilities [Yeats, 1914]; it will act as a true guidance to manage our ego and keep us ‘on track’.
+Creativity; without economical constraint exposed by yield curves, currencies and cost of capital, we can focus on wasteful virtues and barren passion's; in dreams begins responsibility [Yeats, 1914]; it will act as a true guidance to manage our ego and keep us ‘on track’.
 
 Construction: we can standardize the structure and deploy a simple build process. Standardization is based on free available GeoDesic mathematical construction patterns. We can apply these standard patterns over and over again, because the ‘construction foundation’ profile will always be the same.
 
