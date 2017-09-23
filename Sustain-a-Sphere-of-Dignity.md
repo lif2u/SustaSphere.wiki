@@ -17,11 +17,6 @@ For our Venus, a physical implementation of SustaSphere – an artificial atoll
 * For those who seek shelter and want to express their emotions - violated in their dignity - the virtual implementation of SustaSphere offers a casting medium. 
 * It can even be used in offering services in a virtual 3D-world (hopefully I can share the current prototype today !). However, offering a virtual 3D-world is highly computing intensive; luckily, the way the physical shelter makes use of natural energy sources offers a completely eco-friendly compute-grid.
 
-I recognise that this post can trigger a zillion question; don't be afraid in posting them. This might be even more valuable to the jury or 'others'.
-
-# On air
-Our 3D virtual prototype is now available; [check it out](http://www.sustasphere.org/).
-
 # Why at sea
 Since most people tend to live on land, the obvious question arises: ‘why at sea’. It is obvious that we share the same point of view on this. There for, let me elaborate my point of view.
 
