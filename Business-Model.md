@@ -1,7 +1,7 @@
 # Business Model
 The diagram below depicts the coherency, dependencies and the forces exposed on a SustaSphere (natural phenomena, capital, services, etc). For sake of simplicity and since the current state of the SustaSphere is pre-inception; the (complex) relationships will not be further elaborated here and now.
 
-![business model](http://sustasphere.org/content/businessmodel.png)
+![business model](https://challenge.whatdesigncando.com//app/assets/cache/1429803108/sustasphere-sustain-a-sphere-of-dignity-820x512.jpg)
 
 For the sake of business feasibility analysis, only the costs of building the assets will be estimated. These costs are constrained to the costs of material; we assume that SustaSphere will have its own knowledge and construction skills.
 
